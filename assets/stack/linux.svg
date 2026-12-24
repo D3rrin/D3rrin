@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="86" viewBox="0 0 96 86">
+<title>Linux</title>
+<defs>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="3" y1="7" x2="29" y2="24"><stop stop-color="#61f2fc"/><stop offset=".53" stop-color="#92bfff"/><stop offset="1" stop-color="#d79aff"/></linearGradient>
+<linearGradient id="rim" x2="1" y2=".6"><stop stop-color="#60edee"/><stop offset="1" stop-color="#ba80ff"/></linearGradient>
+<radialGradient id="bg" cy=".27" r=".8"><stop stop-color="#19284b"/><stop offset="1" stop-color="#080e22"/></radialGradient>
+</defs>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#bg)" stroke="url(#rim)" stroke-opacity=".54"/>
+<g fill="url(#light)" transform="translate(30 15) scale(1.125)"><path d="M16 1Q10 1 10 10C10 15 4 17 5 24L2 28L11 31L14 29H18L21 31L30 28L27 24C28 17 22 15 22 10Q22 1 16 1Z"/><g fill="#0a1025"><ellipse cx="13.5" cy="9" rx="1.4" ry="2.3"/><ellipse cx="18.5" cy="9" rx="1.4" ry="2.3"/><path d="M12 12L16 10L20 12L16 14ZM12 15Q16 18 20 15C24 23 25 28 16 28S8 23 12 15Z"/></g></g>
+<text x="48" y="69" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#e2ecff">Linux</text></svg>

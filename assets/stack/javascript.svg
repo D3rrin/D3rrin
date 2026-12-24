@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="86" viewBox="0 0 96 86">
 <title>JavaScript</title>
-<defs><radialGradient id="glow" cy=".32" r=".7"><stop stop-color="#67dcff" stop-opacity=".16"/><stop offset="1" stop-color="#67dcff" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="3" width="94" height="80" rx="13" fill="#080f23"/>
-<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#glow)" stroke="#67dcff" stroke-opacity=".46"/>
-<g color="#67dcff" fill="#67dcff" fill-rule="evenodd" transform="translate(30 15) scale(1.125)"><rect x="2" y="2" width="28" height="28" rx="3"/><g fill="#0a1025"><text x="19" y="27" font-size="17" letter-spacing="-.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold">JS</text></g></g>
+<defs>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="3" y1="7" x2="29" y2="24"><stop stop-color="#61f2fc"/><stop offset=".53" stop-color="#92bfff"/><stop offset="1" stop-color="#d79aff"/></linearGradient>
+<linearGradient id="rim" x2="1" y2=".6"><stop stop-color="#60edee"/><stop offset="1" stop-color="#ba80ff"/></linearGradient>
+<radialGradient id="bg" cy=".27" r=".8"><stop stop-color="#19284b"/><stop offset="1" stop-color="#080e22"/></radialGradient>
+</defs>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#bg)" stroke="url(#rim)" stroke-opacity=".54"/>
+<g fill="url(#light)" transform="translate(30 15) scale(1.125)"><rect x="2" y="2" width="28" height="28" rx="3"/><g fill="#0a1025"><text x="19" y="27" font-size="17" letter-spacing="-.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold">JS</text></g></g>
 <text x="48" y="69" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#e2ecff">JavaScript</text></svg>
