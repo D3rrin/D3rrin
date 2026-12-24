@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="86" viewBox="0 0 96 86">
+<title>Notion</title>
+<defs><radialGradient id="glow" cy=".32" r=".7"><stop stop-color="#80c3ff" stop-opacity=".16"/><stop offset="1" stop-color="#80c3ff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="#080f23"/>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#glow)" stroke="#80c3ff" stroke-opacity=".46"/>
+<g color="#80c3ff" fill="#80c3ff" fill-rule="evenodd" transform="translate(30 15) scale(1.125)"><path d="M1 4L24 2L31 7V28L8 30L1 25ZM4 5L9 8L28 7L23 4ZM9 10V28L29 26V9Z"/><text x="18" y="25" font-size="19" letter-spacing="-.8" text-anchor="middle" font-family="Georgia,sans-serif" font-weight="bold">N</text></g>
+<text x="48" y="69" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#e2ecff">Notion</text></svg>

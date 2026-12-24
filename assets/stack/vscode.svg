@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="86" viewBox="0 0 96 86">
+<title>VS Code</title>
+<defs><radialGradient id="glow" cy=".32" r=".7"><stop stop-color="#9daaff" stop-opacity=".16"/><stop offset="1" stop-color="#9daaff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="#080f23"/>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#glow)" stroke="#9daaff" stroke-opacity=".46"/>
+<g color="#9daaff" fill="#9daaff" fill-rule="evenodd" transform="translate(30 15) scale(1.125)"><path d="M23 1L30 4V28L23 31L10 19L4 24L1 22V10L4 8L10 13ZM5 13V19L8 16ZM14 16L23 23V9Z"/></g>
+<text x="48" y="69" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#e2ecff">VS Code</text></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="86" viewBox="0 0 96 86">
+<title>Visual Studio</title>
+<defs><radialGradient id="glow" cy=".32" r=".7"><stop stop-color="#b69aff" stop-opacity=".16"/><stop offset="1" stop-color="#b69aff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="#080f23"/>
+<rect x="1" y="3" width="94" height="80" rx="13" fill="url(#glow)" stroke="#b69aff" stroke-opacity=".46"/>
+<g color="#b69aff" fill="#b69aff" fill-rule="evenodd" transform="translate(30 15) scale(1.125)"><path d="M22 2L31 5V27L22 30L11 19L5 25L1 23V9L5 7L11 13ZM5 12V20L9 16ZM14 16L23 25V7Z"/><path d="M23 3V29" stroke="#0c1532" opacity=".6"/></g>
+<text x="48" y="69" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="bold" fill="#e2ecff">Visual Studio</text></svg>
