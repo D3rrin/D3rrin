@@ -27,3 +27,5 @@ I’m Derrin. I write Python and JavaScript, and I’m curious about how softwar
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/YOUR-HANDLE/) &nbsp; [![Email](./assets/email.svg)](mailto:you@example.com)
 
 <!-- [![Portfolio](./assets/portfolio.svg)](https://YOUR-PORTFOLIO.example) -->
+
+<img src="https://komarev.com/ghpvc/?username=D3rrin&color=8B5CF6&style=flat-square&label=Profile+Views" alt="Profile Views">
